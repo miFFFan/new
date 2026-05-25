@@ -1,0 +1,30 @@
+.tooltip {
+    background-color: gray;
+    position: relative;
+    cursor: pointer;
+    color: red;
+}
+
+p{
+    font-size: 40px;
+}
+
+.tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    max-width: 200px;
+    padding: 10px;
+    background-color: darkblue;
+    color: #fff;
+    pointer-events: none;
+    opacity: 0;
+    transition: transform 0.5s ease-out, opacity 0.2s ease-out;
+}
+
+.tooltip-animated::after {
+    transform: translateY(100%);
+    opacity: 1;
+}

@@ -1,0 +1,17 @@
+a{
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 50px;
+    color: white;
+}
+button{
+    background: rgb(11, 54, 96);
+    width: 150px;
+    height: 150px;
+}
+
+button:hover{
+    background-color: blue ;
+    transition: 0.3s ease-in-out;
+}

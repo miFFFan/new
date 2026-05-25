@@ -1,0 +1,45 @@
+.accordeon__item {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.accordeon__qustion {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 0;
+    color: darkblue;
+    background-color: #ffffff;
+    cursor: pointer;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+.accordeon__qustion::after {
+    content: '\25BC';
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+.accordeon__qustion--active::after {
+    transform: rotate(180deg);
+    transition: transform 0.3s ease;
+}
+
+.accordeon__answer {
+    padding: 0 20px 10px;
+    font-size: 14px;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+    opacity: 0;
+    box-sizing: border-box;
+}
+
+.accordeon__answervisible {
+    opacity: 1;
+}
